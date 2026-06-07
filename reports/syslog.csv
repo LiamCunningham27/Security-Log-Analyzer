@@ -1,0 +1,10 @@
+Username,Failed Attempts,Standing
+jdoe,0,No-Risk
+admin,12,Critical
+root,8,Critical
+alice,0,No-Risk
+bob,0,No-Risk
+guest,10,Critical
+serviceA,1,Low-Risk
+charlie,3,Medium-Risk
+daniel,2,Low-Risk
